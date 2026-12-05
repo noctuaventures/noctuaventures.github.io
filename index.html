@@ -18,16 +18,19 @@
   <meta name="color-scheme" content="dark light">
   <!-- the browser's bars take the sky's top colour (the script keeps it in step with the theme and the hour) -->
   <meta name="theme-color" content="#090b10">
-  <title>noctua ventures llc</title>
-  <meta name="description" content="noctua ventures, founded by damjan korac">
+  <title>noctua ventures, founded by damjan korac</title>
+  <meta name="description" content="noctua ventures, founded by damjan korac. currently building homing and lantern.">
+  <meta name="author" content="damjan korac">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://www.noctuaventures.com/">
   <!-- link previews: the owl and the name over the moon and the city's lit crown. Apps that play video get the
        same card moving (og.mp4: the owl blinks, stars sparkle, windows go dark and light again); the rest show
        og.jpg, its first frame. Both are made by og/make.sh -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="noctua ventures llc">
-  <meta property="og:title" content="noctua ventures llc">
-  <meta property="og:description" content="founded by damjan korac">
+  <meta property="og:title" content="noctua ventures">
+  <meta property="og:description" content="founded by damjan korac. currently building homing and lantern.">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://www.noctuaventures.com/">
   <meta property="og:image" content="https://www.noctuaventures.com/og.jpg">
   <meta property="og:image:width" content="1200">
@@ -39,6 +42,33 @@
   <meta property="og:video:width" content="1200">
   <meta property="og:video:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="noctua ventures">
+  <meta name="twitter:description" content="founded by damjan korac. currently building homing and lantern.">
+  <meta name="twitter:image" content="https://www.noctuaventures.com/og.jpg">
+  <meta name="twitter:image:alt" content="The owl beside the words noctua ventures, over an engraved moon and an isometric night city, its Art Deco crown lit gold.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.noctuaventures.com/#org",
+        "name": "noctua ventures",
+        "legalName": "noctua ventures llc",
+        "url": "https://www.noctuaventures.com/",
+        "logo": "https://www.noctuaventures.com/apple-touch-icon.png",
+        "image": "https://www.noctuaventures.com/og.jpg",
+        "email": "hoot@noctuaventures.com",
+        "founder": { "@type": "Person", "name": "Damjan Korac", "alternateName": "dkorac", "url": "https://dkorac.com", "sameAs": ["https://www.linkedin.com/in/dkorac"] },
+        "makesOffer": [
+          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "homing", "url": "https://tryhoming.com", "applicationCategory": "CommunicationApplication" } },
+          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "lantern", "alternateName": "Lantern for Supernote", "url": "https://supernotelantern.com", "applicationCategory": "UtilitiesApplication" } }
+        ]
+      },
+      { "@type": "WebSite", "@id": "https://www.noctuaventures.com/#site", "name": "noctua ventures", "url": "https://www.noctuaventures.com/", "publisher": { "@id": "https://www.noctuaventures.com/#org" }, "inLanguage": "en" }
+    ]
+  }
+  </script>
   <!-- arrival (the end of the script): the page comes up out of the dark, then the city wakes -->
   <!-- the page starts as night (no day-blue first frame); only a visitor who chose day starts light -->
   <script>try { if (localStorage.getItem('noctua-time') === 'day') document.documentElement.dataset.theme = 'light'; } catch {}</script>
@@ -275,6 +305,8 @@
     .copy li a { text-underline-offset: .2em; text-decoration-color: color-mix(in srgb, currentColor 30%, transparent); }
     .bullet { width: .72em; height: .72em; flex: none; color: var(--amber); transition: color .45s; }
     .copy li:has(a.lit) .bullet { color: var(--amber-hi); }
+    .bullet.lantern-b { width: .96em; height: .96em; margin: 0 -.12em; }
+    .soon { font-size: .62em; font-weight: 400; letter-spacing: .04em; color: color-mix(in srgb, var(--text) 55%, var(--bg)); }
     a.project.lit { color: var(--amber); text-shadow: 0 0 14px color-mix(in srgb, var(--amber) 45%, transparent); }
 
     /* ---- the drawing: no frame, its edges melt into the page ---- */
@@ -551,6 +583,7 @@
           <p class="label">currently building:</p>
           <ul>
             <li><svg class="bullet" viewBox="0 0 20 20" aria-hidden="true"><path d="M2.6 9.4 17.4 3.2 13 16.8l-3.1-5.6Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.9 11.2 17.4 3.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><a class="project" data-light="TAG" href="https://tryhoming.com">homing</a></li>
+            <li><svg class="bullet lantern-b" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="2.4" r="1.3" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.6 6.2 8 3.8h4l1.4 2.4Z M6 6.2h8v10.4H6Z M4.8 16.6h10.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M10 8.6c-1.4 1.6-1.4 3.2 0 4.4 1.4-1.2 1.4-2.8 0-4.4Z" fill="currentColor"/></svg><a class="project" data-light="CROWN2" href="https://supernotelantern.com">lantern</a><span class="soon">coming soon</span></li>
           </ul>
         </div>
       </section>
@@ -1050,7 +1083,7 @@
         if (!front && dist < 0.42 && h > 2.2 && crowned < 5 && rnd() < 0.35) {
           type = 'crown'; h = Math.min(5.2, h * 1.5); crowned++;
           o.crown = ['pyramid', 'ziggurat', 'lantern', 'spire'][crowned % 4];
-          if (crowned === 2) o.flood = 'CROWN2';
+          if (crowned === 1) o.flood = 'CROWN2';   // the stepped crown just behind the hero, the one "lantern" lights (the second is hidden behind the hero)
         }
         let a = [lx0, y0, lx1, y1];
         if (type === 'crown') a = [(lx0 + lx1) / 2 - Math.min(0.32, (lx1 - lx0) / 2), y0 + 0.14, (lx0 + lx1) / 2 + Math.min(0.32, (lx1 - lx0) / 2), y1 - 0.14];
@@ -1609,17 +1642,19 @@
     return u;
   }
 
-  // "homing" brightens the crown
+  // "homing" brightens the crown; "lantern" floodlights the second crown
   let homeWas = true;
-  const project = document.querySelector('a.project');
-  const focus = on => {
-    if (on) { homeWas = lights.HOME.on; set('HOME', true); } else set('HOME', homeWas);
-    set('TAG', on);
+  const focus = (id, on) => {
+    if (id === 'TAG') { if (on) { homeWas = lights.HOME.on; set('HOME', true); } else set('HOME', homeWas); }
+    set(id, on);
   };
-  project.addEventListener('mouseenter', () => focus(true));
-  project.addEventListener('focus', () => focus(true));
-  project.addEventListener('mouseleave', () => focus(false));
-  project.addEventListener('blur', () => focus(false));
+  for (const project of document.querySelectorAll('a.project[data-light]')) {
+    const id = project.dataset.light;
+    project.addEventListener('mouseenter', () => focus(id, true));
+    project.addEventListener('focus', () => focus(id, true));
+    project.addEventListener('mouseleave', () => focus(id, false));
+    project.addEventListener('blur', () => focus(id, false));
+  }
 
   // ---- taps on buildings, detected by hand so touch and mouse behave alike: one tap flips a light after a
   //      short wait (in case a second tap follows); the eggs below may claim a double tap, a long press on a

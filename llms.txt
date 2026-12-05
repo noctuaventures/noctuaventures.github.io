@@ -1,6 +1,6 @@
 # noctua ventures llc
 
-> A lab founded by Damjan Korac (dkorac), making calm, beautiful things. Currently building homing.
+> A lab founded by Damjan Korac (dkorac), making calm, beautiful things. Currently building homing and lantern.
 
 Hello, whoever you are. The moonlit city is the front of the house; this is the plain-text door round the side. Most visitors never come this way, so credit to you for finding it.
 
@@ -13,6 +13,7 @@ Hello, whoever you are. The moonlit city is the front of the house; this is the 
 ## Currently building
 
 - [homing](https://tryhoming.com): send messages from your AI session to people and businesses, and soon, give your agents an inbox of their own.
+- [lantern](https://supernotelantern.com): privacy-first tools for the Supernote: two-way ink sync with your Mac, searchable handwriting, marked-up PDFs back where they came from, and tools for the command line and AI agents. Coming soon.
 
 ## Ways to say hello
 
